@@ -1,0 +1,4 @@
+interface:
+  display_name: "地点文旅 Grok"
+  short_description: "面向Grok单图视频生成家乡文旅分镜、转场桥和剪映拼接表"
+  default_prompt: "使用 $hometown-tourism-grok 为[地点]制作一套单图逐镜的15秒家乡旅游片素材、Grok提示词和剪映拼接表。"

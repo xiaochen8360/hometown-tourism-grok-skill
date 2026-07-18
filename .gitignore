@@ -1,0 +1,14 @@
+.DS_Store
+outputs/
+work/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
+.env.*
+
